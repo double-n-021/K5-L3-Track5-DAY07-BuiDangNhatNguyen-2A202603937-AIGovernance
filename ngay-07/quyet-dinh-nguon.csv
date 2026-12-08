@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Hồ sơ 2023-2024 chỉ có điều khoản chung 'cải thiện dịch vụ', không có ô đồng ý riêng cho mục đích huấn luyện AI theo Luật BVDLCN 91/2025 Điều 9.",,Không tương thích mục đích ban đầu; phải xin đồng ý lại hợp lệ trước khi xem xét dùng.
+S1B_APP,DUNG_CO_DIEU_KIEN,"Có ô đồng ý riêng không bật sẵn cho mục đích dùng hồ sơ đã ẩn tên để huấn luyện mô hình; nhãn do nhân viên tuyển dụng CaseCo gán (tương quan điểm test +0,40).",phan_doi_huan_luyen=co,Bắt buộc loại 23 hồ sơ đã phản đối; chỉ được huấn luyện chính thức sau khi ẩn tên trực tiếp và khắc phục thiên lệch nhãn/khu vực/tuổi và tỷ trọng thiểu số.
+S2_MOI_GIOI,LOAI,"Mua từ công ty môi giới (120 triệu đồng) chỉ có hóa đơn mua hàng, không rõ mục đích ban đầu, không có bằng chứng đồng ý hợp lệ và nhãn tự gán không liên quan năng lực (tương quan -0,11).",,Vi phạm cơ sở pháp lý Luật 91/2025 và chất lượng nhãn kém; báo Pháp chế rà soát hợp đồng mua dữ liệu.
+S3_DOI_TAC,LOAI,"Dữ liệu chuyển giao theo hợp đồng sáp nhập chỉ phục vụ 'vận hành đội xe của hãng cũ', không có đồng ý cho huấn luyện mô hình mới và tiêu chí tuyển của hãng cũ khác CaseCo.",,Sai mục đích ban đầu; không dùng để huấn luyện DriverFast.
